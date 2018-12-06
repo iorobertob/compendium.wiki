@@ -1,4 +1,3 @@
-SCREENS
 
 - Home Screen 
 - Map, 
