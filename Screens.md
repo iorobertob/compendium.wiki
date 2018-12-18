@@ -1,4 +1,4 @@
-
+# 
 - Home Screen 
 - Map, 
 - Search field,   
@@ -73,10 +73,10 @@ USER TYPES:
 - Public
 
 
-Events Screen:
+### Events Screen:
 ![Events Screen](https://github.com/iorobertob/compendium/blob/master/designs/Events.png) 
 
-Events Screen - menu selected:
+### Events Screen - menu selected:
 ![Events Screen - menu selected](https://github.com/iorobertob/compendium/blob/master/designs/Events%20-%20menu%20selected.png) 
 
 Events Screen - with search bar:
