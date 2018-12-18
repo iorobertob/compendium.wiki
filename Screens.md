@@ -72,5 +72,8 @@ USER TYPES:
 - Organizations
 - Public
 
+![Event Screen](https://github.com/iorobertob/compendium/blob/master/designs/Events.png)
+
+
 
 
